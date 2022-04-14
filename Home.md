@@ -218,7 +218,7 @@ cat /home/ubuntu/.ssh/id_rsa
 cat /home/ubuntu/.ssh/id_rsa.pub
 ```
 
-### General Moodle Selenium Script
+### General AOS Selenium Script
 Setup a proper path, I call my virtualenv dir "venv", and  I've got the virtualenv command installed in /usr/local/bin
 ```
 PATH=${PATH}:/usr/local/bin
@@ -228,7 +228,7 @@ fi
 . venv/bin/activate
 pip3 install faker
 pip3 install selenium
-cd /var/lib/jenkins/workspace/MoodleAws/
+cd /var/lib/jenkins/workspace/aosaws/
 python3 -m unittest discover --pattern=moodle_tests.py
 deactivate
 ```
